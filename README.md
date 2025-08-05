@@ -30,7 +30,7 @@ Rallies-cli is different. It's powered by real-time market data that updates con
 
 ```bash
 # Install from source
-git clone https://github.com/your-username/rallies-cli.git
+git clone https://github.com/rallies/rallies-cli.git
 cd rallies-cli
 pip install -e .
 
