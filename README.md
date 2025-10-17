@@ -4,7 +4,7 @@
   
   **AI-Powered investment research**
   
-  *ChatGPT for traders, backed by real-time financial data*
+  *DeepSeek for traders, backed by real-time financial data*
 
   [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
   [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
@@ -16,11 +16,11 @@
 
 ## ✨ What is rallies-cli?
 
-Rallies CLI is an intelligent investment research agent built by [Rallies](https://rallies.ai) that combines the conversational power of AI with real-time financial data. Think of it as ChatGPT specifically designed for traders and investors, equipped with live market data, news feeds, and comprehensive financial analysis capabilities.
+Rallies CLI is an intelligent investment research agent built by [Rallies](https://rallies.ai) that combines the conversational power of AI with real-time financial data. Think of it as DeepSeek specifically designed for traders and investors, equipped with live market data, news feeds, and comprehensive financial analysis capabilities.
 
-#### What's different from ChatGPT, Perplexity Finance, etc?
+#### What's different from DeepSeek, Perplexity Finance, etc?
 
-Most AI tools like ChatGPT rely on outdated market data and web searches that aren't real-time. Try asking them "summarize today's options flow for AAPL" or "find stocks with inside day patterns today" - they simply can't deliver accurate, current results because they lack live financial data.
+Most AI tools like DeepSeek rely on outdated market data and web searches that aren't real-time. Try asking them "summarize today's options flow for AAPL" or "find stocks with inside day patterns today" - they simply can't deliver accurate, current results because they lack live financial data.
 
 Rallies-cli is different. It's powered by real-time market data that updates continuously, enabling complex queries that other AI tools can't handle. This means you get accurate, current analysis instead of outdated information from web searches.
  
@@ -30,7 +30,7 @@ Rallies-cli is different. It's powered by real-time market data that updates con
 
 ```bash
 # Install from source
-git clone https://github.com/your-username/rallies-cli.git
+git clone https://github.com/20000786/rallies-cli.git
 cd rallies-cli
 pip install -e .
 
@@ -44,7 +44,7 @@ pip install rallies
 1. **Get your OpenAI API key** from [OpenAI Platform](https://platform.openai.com/)
 2. **Set environment variable**:
    ```bash
-   export OPENAI_API_KEY="sk-your-api-key-here"
+   export DeepSeek_API_KEY=sk-your-api-key-here
    ```
 3. **Launch rallies from your terminal**:
    ```bash
@@ -99,7 +99,7 @@ That's it! You're ready to start researching.
 
 ### OpenAI API Key (Required)
 ```bash
-export OPENAI_API_KEY="sk-your-openai-key"
+export DEEPSEEK_API_KEY=sk-your-openai-key
 ```
 
 ### Rallies.ai API Key (Optional - Higher usage limits)
@@ -120,7 +120,7 @@ The Rallies.ai API key provides you higher rate limits. You can get your key by 
 
 ### Dependencies
 
-- `openai` - GPT-4 integration
+- `openai` - DeepSeek integration
 - `rich` - Terminal formatting and colors  
 - `requests` - HTTP requests for data APIs
 - `inquirer` - Interactive prompts
@@ -133,7 +133,7 @@ The Rallies.ai API key provides you higher rate limits. You can get your key by 
 
 **"OpenAI API Key not found"**
 ```bash
-export OPENAI_API_KEY="sk-your-key-here"
+export DEEPSEEK_API_KEY=sk-your-key-here
 ```
 
 **"Rate limit exceeded"**
